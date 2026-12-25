@@ -1,5 +1,5 @@
 # Etapa 1: Backend PHP con Slim
-FROM php:8.1-fpm
+FROM php:8.6-fpm
 
 # Instala las dependencias necesarias para Slim
 RUN apt-get update && apt-get install -y \
