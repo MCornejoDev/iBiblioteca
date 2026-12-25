@@ -34,7 +34,7 @@
     "cordova-plugin-statusbar": "^3.0.0",
     "rxjs": "^7.5.0",
     "tslib": "^2.2.0",
-    "zone.js": "~0.13.3"
+    "zone.js": "~0.16.0"
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "~16.2.15",
